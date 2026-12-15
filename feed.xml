@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+    <title>Bibelwerkstatt</title>
+    <link href="https://ev134131.github.io/website/feed.xml" rel="self" />
+    <link href="https://ev134131.github.io/website" />
+    <updated>2026-11-03T20:09:38+01:00</updated>
+    <author>
+        <name>Eva Schiffel</name>
+    </author>
+    <id>https://ev134131.github.io/website</id>
+
+    <entry>
+        <title>Testbericht</title>
+        <author>
+            <name>Eva Schiffel</name>
+        </author>
+        <link href="https://ev134131.github.io/website/testbericht.html"/>
+        <id>https://ev134131.github.io/website/testbericht.html</id>
+            <category term="Berichte"/>
+
+        <updated>2026-09-29T10:47:03+02:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    ... denn bei Dir ist die Quelle des Lebens. Ps. 36,10 Das ist ein Testbericht mit dem Blockeditor.
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                
+    <figure class="blockquote">
+      <blockquote>... denn bei Dir ist die Quelle des Lebens.</blockquote>
+      <figcaption>Ps. 36,10</figcaption>
+    </figure>
+
+  <p>
+    Das ist ein Testbericht mit dem Blockeditor.
+  </p>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>Kurstermin</title>
+        <author>
+            <name>Eva Schiffel</name>
+        </author>
+        <link href="https://ev134131.github.io/website/2026-08-30-testtermin-2.html"/>
+        <id>https://ev134131.github.io/website/2026-08-30-testtermin-2.html</id>
+        <media:content url="https://ev134131.github.io/website/media/posts/9/CIMG4586a.jpg" medium="image" />
+            <category term="Termine"/>
+
+        <updated>2026-08-01T16:26:40+02:00</updated>
+            <summary type="html">
+                <![CDATA[
+                        <img src="https://ev134131.github.io/website/media/posts/9/CIMG4586a.jpg" alt="" />
+                    Termintext kjhjkgh lkkhkjh lkhjlkj Da ist ljhkjhdfj fgs gfsdfgsdfhghdgj sfhgjhsgjfjsgj sgjdgjgfhnujod dghd fgh dfjf dfgjfghj fghj fdgn fghj ghjfhjfghkfkfjkfhk jhjhj&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                    <p><img src="https://ev134131.github.io/website/media/posts/9/CIMG4586a.jpg" class="type:primaryImage" alt="" /></p>
+                <p>Termintext</p><p>kjhjkgh
+lkkhkjh 
+lkhjlkj
+Da ist
+ljhkjhdfj
+fgs
+gfsdfgsdfhghdgj
+sfhgjhsgjfjsgj
+sgjdgjgfhnujod
+dghd fgh dfjf
+dfgjfghj
+fghj
+fdgn
+fghj</p><p>ghjfhjfghkfkfjkfhk jhjhj kjhkjh lkjkjio  lkjlkj  lkjl kljoi  lkjlkjpsa  sdldj alkjc  jhdjfh l hjkjha
+ kjkh lklsd ljlooüü  klasjd aoi alksd </p><p>ENDE</p>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>Testtermin</title>
+        <author>
+            <name>Eva Schiffel</name>
+        </author>
+        <link href="https://ev134131.github.io/website/2026-08-08-testtermin.html"/>
+        <id>https://ev134131.github.io/website/2026-08-08-testtermin.html</id>
+            <category term="Termine"/>
+
+        <updated>2026-05-31T19:16:48+02:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    Termin mit Text, aber ohne Foto.
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p>Termin mit Text, aber ohne Foto.</p>
+            ]]>
+        </content>
+    </entry>
+</feed>

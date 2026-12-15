@@ -1,0 +1,60 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "Bibelwerkstatt",
+    "description": "",
+    "home_page_url": "https://ev134131.github.io/website",
+    "feed_url": "https://ev134131.github.io/website/feed.json",
+    "user_comment": "",
+    "icon": "https://ev134131.github.io/website/media/website/bibelwerkstatt-logo.png",
+    "author": {
+        "name": "Eva Schiffel"
+    },
+    "items": [
+        {
+            "id": "https://ev134131.github.io/website/testbericht.html",
+            "url": "https://ev134131.github.io/website/testbericht.html",
+            "title": "Testbericht",
+            "summary": "... denn bei Dir ist die Quelle des Lebens. Ps. 36,10 Das ist ein Testbericht mit dem Blockeditor.",
+            "content_html": "\n    <figure class=\"blockquote\">\n      <blockquote>... denn bei Dir ist die Quelle des Lebens.</blockquote>\n      <figcaption>Ps. 36,10</figcaption>\n    </figure>\n\n  <p>\n    Das ist ein Testbericht mit dem Blockeditor.\n  </p>",
+            "author": {
+                "name": "Eva Schiffel"
+            },
+            "tags": [
+                   "Berichte"
+            ],
+            "date_published": "2026-09-29T10:47:03+02:00",
+            "date_modified": "2026-09-29T10:47:12+02:00"
+        },
+        {
+            "id": "https://ev134131.github.io/website/2026-08-30-testtermin-2.html",
+            "url": "https://ev134131.github.io/website/2026-08-30-testtermin-2.html",
+            "title": "Kurstermin",
+            "summary": "Termintext kjhjkgh lkkhkjh lkhjlkj Da ist ljhkjhdfj fgs gfsdfgsdfhghdgj sfhgjhsgjfjsgj sgjdgjgfhnujod dghd fgh dfjf dfgjfghj fghj fdgn fghj ghjfhjfghkfkfjkfhk jhjhj&hellip;",
+            "content_html": "<p>Termintext</p><p>kjhjkgh\nlkkhkjh \nlkhjlkj\nDa ist\nljhkjhdfj\nfgs\ngfsdfgsdfhghdgj\nsfhgjhsgjfjsgj\nsgjdgjgfhnujod\ndghd fgh dfjf\ndfgjfghj\nfghj\nfdgn\nfghj</p><p>ghjfhjfghkfkfjkfhk jhjhj kjhkjh lkjkjio  lkjlkj  lkjl kljoi  lkjlkjpsa  sdldj alkjc  jhdjfh l hjkjha\n kjkh lklsd ljlooüü  klasjd aoi alksd </p><p>ENDE</p>",
+            "image": "https://ev134131.github.io/website/media/posts/9/CIMG4586a.jpg",
+            "author": {
+                "name": "Eva Schiffel"
+            },
+            "tags": [
+                   "Termine"
+            ],
+            "date_published": "2026-08-01T16:26:40+02:00",
+            "date_modified": "2026-09-29T11:16:42+02:00"
+        },
+        {
+            "id": "https://ev134131.github.io/website/2026-08-08-testtermin.html",
+            "url": "https://ev134131.github.io/website/2026-08-08-testtermin.html",
+            "title": "Testtermin",
+            "summary": "Termin mit Text, aber ohne Foto.",
+            "content_html": "<p>Termin mit Text, aber ohne Foto.</p>",
+            "author": {
+                "name": "Eva Schiffel"
+            },
+            "tags": [
+                   "Termine"
+            ],
+            "date_published": "2026-05-31T19:16:48+02:00",
+            "date_modified": "2026-11-03T20:09:38+01:00"
+        }
+    ]
+}
