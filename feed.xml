@@ -3,12 +3,25 @@
     <title>Bibelwerkstatt</title>
     <link href="https://ev134131.github.io/website/feed.xml" rel="self" />
     <link href="https://ev134131.github.io/website" />
-    <updated>2026-11-03T20:09:38+01:00</updated>
+    <updated>2026-12-15T14:36:30+01:00</updated>
     <author>
         <name>Eva Schiffel</name>
     </author>
     <id>https://ev134131.github.io/website</id>
 
+    <entry>
+        <title>termin</title>
+        <author>
+            <name>Eva Schiffel</name>
+        </author>
+        <link href="https://ev134131.github.io/website/termin.html"/>
+        <id>https://ev134131.github.io/website/termin.html</id>
+            <category term="Termine"/>
+
+        <updated>2026-12-15T14:36:30+01:00</updated>
+            <summary></summary>
+        <content></content>
+    </entry>
     <entry>
         <title>Testbericht</title>
         <author>
